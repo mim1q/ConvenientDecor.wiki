@@ -20,7 +20,7 @@ If enchanted with Infinity, you don't have to worry about refilling it.
 
 ## Hay Stack, Leaf Piles
 
-Players can walk through them, but monsters cannot. They can still see you, so skeletons may shoot and creepers might explode when nearby!
+Players can walk through them, but monsters cannot. They can still see you, so skeletons may shoot and creepers might explode when nearby!  
 Additionally, you can jump into them from any height and take no fall damage.
 
 ## Decorative-only blocks
