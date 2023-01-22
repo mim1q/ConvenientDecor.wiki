@@ -1,5 +1,14 @@
 # Welcome to the Convenient Decor wiki!
 
+<p align="center">
+  <a href="https://ko-fi.com/mim1q">
+    <img src="https://raw.githubusercontent.com/mim1q/ModPageAssets/main/badges/ko-fi.png" alt="Support me on Ko-Fi">
+  </a>    
+  <a href="https://discord.gg/6TjQbSjbuB">
+    <img src="https://raw.githubusercontent.com/mim1q/ModPageAssets/main/badges/discord.png" alt="Join my Discord">
+  </a>
+</p>
+
 Thank you for checking out my mod! :smile: This wiki contains all the essential information about Convenient Decor  
 Crafting recipes are available through mods like [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)  
 Most of the items can also be somehow placed in your world, so you can use them both for their *convenient* function and as *decor*!
