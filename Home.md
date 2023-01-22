@@ -1,5 +1,3 @@
-# Welcome to the Convenient Decor wiki!
-
 <p align="center">
   <a href="https://ko-fi.com/mim1q">
     <img src="https://raw.githubusercontent.com/mim1q/ModPageAssets/main/badges/ko-fi.png" alt="Support me on Ko-Fi">
@@ -8,6 +6,8 @@
     <img src="https://raw.githubusercontent.com/mim1q/ModPageAssets/main/badges/discord.png" alt="Join my Discord">
   </a>
 </p>
+
+# Welcome to the Convenient Decor wiki!
 
 Thank you for checking out my mod! :smile: This wiki contains all the essential information about Convenient Decor  
 Crafting recipes are available through mods like [Roughly Enough Items](https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)  
