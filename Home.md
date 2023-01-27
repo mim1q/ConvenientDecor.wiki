@@ -23,6 +23,21 @@ If enchanted with Infinity, you don't have to worry about refilling it.
 Players can walk through them, but monsters cannot. They can still see you, so skeletons may shoot and creepers might explode when nearby!  
 Additionally, you can jump into them from any height and take no fall damage.
 
+## (Upcoming) Umbrellas
+
+16 stylish looks to choose from! Right click in hand to cycle between unfolded and folded.
+
+When opened, they make you fall a bit slower and take less fall damage, capped at 4 hearts.  
+When held during thunder under open sky, it attracts lightning. After getting hit transforms into a Broken Umbrella, which can no longer break your fall.
+
+Can be placed in the world both folded and unfolded using Shift + Right-click - on the ground or leaning against a wall.  
+Can also be placed folded in an Umbrella Stand.
+
+## (Upcoming) Raincoats
+
+Raincoats come in 16 of Minecraft's Dye colors. When worn in the rain, grant you 2 additional max hearts. If it's thundering, grant 2 more hearts!  
+Right click the Raincoat in inventory to put your hood on or remove it.
+
 ## Decorative-only blocks
 
 For now, these Blocks have no function other than being cool decorations for storytelling within your world! ⭐ 
