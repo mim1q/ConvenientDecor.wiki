@@ -77,6 +77,7 @@ Weather Vanes have two modes:
 
   |Power|Gold&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Copper&nbsp;&nbsp;&nbsp;|Iron&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Netherite|
   |-|-|-|-|-|
+  |0|> 0:30|> 1:15|> 5:00|> 15:00|
   |1|0:30|1:15|5:00|15:00|
   |2|0:28|1:10|4:40|14:00|
   |3|0:26|1:05|4:20|13:00|
