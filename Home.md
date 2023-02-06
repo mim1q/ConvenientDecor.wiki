@@ -73,7 +73,7 @@ Weather Vanes have two modes:
   |Power|0|7|15|
 
 - Weather Forecast Mode - the power is based on the remaining time until it starts / stops raining. Forecast time is different for each material!  
-  Each cell in the table below holds the remaining time (minutes:seconds) associated with the redstone power.
+  Each cell in the table below holds the time until weather changes (minutes:seconds) associated with the redstone power.
 
   |Power|Gold&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Copper&nbsp;&nbsp;&nbsp;|Iron&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Netherite|
   |-|-|-|-|-|
