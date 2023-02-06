@@ -43,14 +43,56 @@ When held during thunder under open sky, it attracts lightning. After getting hi
 Can be placed in the world both folded and unfolded using Shift + Right-click - on the ground or leaning against a wall.  
 Can also be placed folded in an Umbrella Stand.
 
-## (Upcoming) Raincoats
+## (Upcoming) Raincoats, Rain Boots and Rain Hats
 
 <img align="right" height="128px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/raincoats.png">
 
-Raincoats come in 16 of Minecraft's Dye colors. When worn in the rain, grant you 2 additional max hearts. If it's thundering, grant 2 more hearts!  
-Right click the Raincoat in inventory to put your hood on or remove it.
+Raincoats, Rain Boots and Rain Hats come in 16 of Minecraft's Dye colors! 
+
+- **Raincoat**  
+  When worn in the rain, grant you 2 additional max hearts. If it's thundering, grant 2 more hearts!  
+  Right click the Raincoat in inventory to put your hood on or remove it.
+
+- **Rain Boots**  
+  Grant you a small speed boots when worn in the rain.
+
+- **Rain Hat**  
+  Currently only decorative! If you want to propose a functionality, join my discord!😃 
 
 <br>
+
+## (Upcoming) Weather Vane
+
+<img align="right" height="128px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/weather_vanes.png">
+
+Come in four different variants: Gold, Copper, Iron and Netherite. They spin and give off signal based on the weather conditions.
+Weather Vanes have two modes: 
+- Weather Detection Mode - the power is based on the current weather:
+  |Weather|Clear|Rain|Thunder|
+  |-|-|-|-|
+  |Power|0|7|15|
+
+- Weather Forecast Mode - the power is based on the remaining time until it starts / stops raining. Forecast time is different for each material!  
+  Each cell in the table below holds the remaining time (minutes:seconds) associated with the redstone power.
+
+  |Power|Gold&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Copper&nbsp;&nbsp;&nbsp;|Iron&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|Netherite|
+  |-|-|-|-|-|
+  |1|0:30|1:15|5:00|15:00|
+  |2|0:28|1:10|4:40|14:00|
+  |3|0:26|1:05|4:20|13:00|
+  |4|0:24|1:00|4:00|12:00|
+  |5|0:22|0:55|3:40|11:00|
+  |6|0:20|0:50|3:20|10:00|
+  |7|0:18|0:45|3:00|9:00|
+  |8|0:16|0:40|2:40|8:00|
+  |9|0:14|0:35|2:20|7:00|
+  |10|0:12|0:30|2:00|6:00|
+  |11|0:10|0:25|1:40|5:00|
+  |12|0:08|0:20|1:20|4:00|
+  |13|0:06|0:15|1:00|3:00|
+  |14|0:04|0:10|0:40|2:00|
+  |15|0:02|0:05|0:20|1:00|
+
 
 ## Decorative-only blocks
 
