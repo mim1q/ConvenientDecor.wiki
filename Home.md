@@ -31,7 +31,7 @@ Additionally, you can jump into them from any height and take no fall damage.
 
 <br>
 
-## (Upcoming) Umbrellas
+## Umbrellas
 
 <img align="right" height="128px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/umbrellas.png">
 
@@ -43,7 +43,7 @@ When held during thunder under open sky, it attracts lightning. After getting hi
 Can be placed in the world both folded and unfolded using Shift + Right-click - on the ground or leaning against a wall.  
 Can also be placed folded in an Umbrella Stand.
 
-## (Upcoming) Raincoats, Rain Boots and Rain Hats
+## Raincoats, Rain Boots and Rain Hats
 
 <img align="right" height="256px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/raincoats.png">
 
@@ -54,14 +54,14 @@ Raincoats, Rain Boots and Rain Hats come in 16 of Minecraft's Dye colors!
   Right click the Raincoat in inventory to put your hood on or remove it.
 
 - **Rain Boots**  
-  Grant you a small speed boots when worn in the rain.
+  Grant you a Speed I when worn in the rain and Speed II if it's thundering.
 
 - **Rain Hat**  
   Currently only decorative! If you want to propose a functionality, join my discord!😃 
 
 <br>
 
-## (Upcoming) Weather Vane
+## Weather Vane
 
 <img align="right" height="128px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/weather_vanes.png">
 
