@@ -45,7 +45,7 @@ Can also be placed folded in an Umbrella Stand.
 
 ## (Upcoming) Raincoats, Rain Boots and Rain Hats
 
-<img align="right" height="128px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/raincoats.png">
+<img align="right" height="256px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/raincoats.png">
 
 Raincoats, Rain Boots and Rain Hats come in 16 of Minecraft's Dye colors! 
 
@@ -96,10 +96,10 @@ Weather Vanes have two modes:
 
 ## Decorative-only blocks
 
-<img align="right" height="128px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/decorative.png">
+<img align="right" height="192px" src="https://raw.githubusercontent.com/mim1q/ConvenientDecor/master/wiki/img/decorative.png">
 
 For now, these Blocks have no function other than being cool decorations for storytelling within your world! ⭐ 
 
 - Pitchfork
-- Shovel, Red, Yellow and Blue Plastic Shovel
+- Shovel + 16 colors of Plastic Shovels
 - Unbundled Hay Bale
